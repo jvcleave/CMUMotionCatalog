@@ -14,6 +14,8 @@ for every take, and the JSON metadata. The SHA-256 is in the [release notes](htt
 
 [Download by category](https://github.com/jvcleave/CMUMotionCatalog/releases/tag/v1.1.1)
 to get the original BVHs and reviewed metadata for any of the 16 categories.
+The [JSON inventory](https://github.com/jvcleave/CMUMotionCatalog/releases/download/v1.1.1/category-contents.json)
+lists every file in each ZIP, with take IDs and reviewed titles for the BVHs.
 
 [Browse the catalog](catalog/) to find individual files or suggest a label
 correction.
