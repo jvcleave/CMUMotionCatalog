@@ -12,7 +12,7 @@ groups motions into 16 categories.
 The ZIP extracts to a `catalog/` folder with all original BVHs, both previews
 for every take, and the JSON metadata. The SHA-256 is in the [release notes](https://github.com/jvcleave/CMUMotionCatalog/releases/tag/v1.1.0).
 
-[Download by category](https://github.com/jvcleave/CMUMotionCatalog/releases/tag/v1.1.1#download-by-category)
+[Download by category](https://github.com/jvcleave/CMUMotionCatalog/releases/tag/v1.1.1)
 to get the original BVHs and reviewed metadata for any of the 16 categories.
 
 [Browse the catalog](catalog/) to find individual files or suggest a label

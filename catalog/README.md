@@ -36,7 +36,7 @@ The [complete catalog ZIP](https://github.com/jvcleave/CMUMotionCatalog/releases
 uses this same directory layout. The `previewPacks` entries refer to the
 earlier [v1.0.0 preview-only release](https://github.com/jvcleave/CMUMotionCatalog/releases/tag/v1.0.0).
 
-[Category ZIPs](https://github.com/jvcleave/CMUMotionCatalog/releases/tag/v1.1.1#download-by-category)
+[Category ZIPs](https://github.com/jvcleave/CMUMotionCatalog/releases/tag/v1.1.1)
 contain the original BVHs and a `catalog.json` with reviewed metadata for that
 category. Each ZIP extracts to its own folder, and BVHs are still located at
 `packID/bvh.path` relative to the index. Takes with a secondary category are
