@@ -12,6 +12,9 @@ groups motions into 16 categories.
 The ZIP extracts to a `catalog/` folder with all original BVHs, both previews
 for every take, and the JSON metadata. The SHA-256 is in the [release notes](https://github.com/jvcleave/CMUMotionCatalog/releases/tag/v1.1.0).
 
+[Download by category](https://github.com/jvcleave/CMUMotionCatalog/releases/tag/v1.1.1#download-by-category)
+to get the original BVHs and reviewed metadata for any of the 16 categories.
+
 [Browse the catalog](catalog/) to find individual files or suggest a label
 correction.
 
@@ -28,7 +31,8 @@ See the [CMU data terms](https://mocap.cs.cmu.edu/) and
 ## Catalog browser
 
 The GitHub Pages browser uses the published catalog index and its still and
-animated previews. Use **Motion filter** to find Partner Work,
+animated previews. Select a category and choose **Download full category ZIP**
+to get every take in that category. Use **Motion filter** to find Partner Work,
 Turns in Place, or Stylized Walks across categories. Category totals count the
 takes returned by that filter, including any take listed in two categories.
 Open **All tags** to browse tags for the current search and filters, ordered by

@@ -36,6 +36,8 @@ main { padding-block: 1.75rem; min-height: 50vh; }
 #filters label { display: block; margin-bottom: .35rem; font-size: .9rem; }
 .search-field { flex: 1 1 16rem; }
 input[type="search"] { width: 100%; }
+.category-summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem 1rem; margin-block: 1em; }
+.category-description { margin: 0; }
 .category-description, #status, footer, #detail-meta { color: var(--muted); }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 205px), 1fr)); gap: 1rem; }
 .card { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 9px; overflow: hidden; color: inherit; text-decoration: none; background: #1a2420; }

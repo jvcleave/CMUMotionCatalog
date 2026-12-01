@@ -36,6 +36,17 @@ The [complete catalog ZIP](https://github.com/jvcleave/CMUMotionCatalog/releases
 uses this same directory layout. The `previewPacks` entries refer to the
 earlier [v1.0.0 preview-only release](https://github.com/jvcleave/CMUMotionCatalog/releases/tag/v1.0.0).
 
+[Category ZIPs](https://github.com/jvcleave/CMUMotionCatalog/releases/tag/v1.1.1#download-by-category)
+contain the original BVHs and a `catalog.json` with reviewed metadata for that
+category. Each ZIP extracts to its own folder, and BVHs are still located at
+`packID/bvh.path` relative to the index. Takes with a secondary category are
+included in both category ZIPs.
+
+To build the ZIPs and release notes from a catalog checkout, run
+`python3 tools/build_category_zips.py /path/to/output --release-tag v1.1.1`
+from the repository root. The script also generates `category-downloads.json`
+for the browser. Copy it into `site/` when publishing a new set of category ZIPs.
+
 ## Contribute labels
 
 Open an issue with the take ID and the proposed change to its title,

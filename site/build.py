@@ -17,6 +17,7 @@ BVH_BASE = (
     "https://raw.githubusercontent.com/jvcleave/CMUMotionCatalog/"
     "91a0f97526c3e2e2baa0bc2fc78eb10dd912447e/catalog"
 )
+RELEASE_DOWNLOADS = "https://github.com/jvcleave/CMUMotionCatalog/releases/download"
 MOTION_FILTERS = {
     "partner-work": "Partner Work",
     "turns-in-place": "Turns in Place",
@@ -100,10 +101,15 @@ def build(output):
     counts = Counter(
         category for take in takes for category in (take["category"], *take["secondaryCategories"])
     )
-    categories = [
-        {**category, "count": counts[category["id"]]}
-        for category in catalog["categories"]
-    ]
+    downloads = json.loads((site / "category-downloads.json").read_bytes())
+    categories = []
+    for category in catalog["categories"]:
+        category_id = category["id"]
+        entry = {**category, "count": counts[category_id]}
+        if downloads["catalogVersion"] == catalog["catalogVersion"] and category_id in downloads["assets"]:
+            filename = downloads["assets"][category_id]["filename"]
+            entry["downloadURL"] = f"{RELEASE_DOWNLOADS}/{downloads['releaseTag']}/{filename}"
+        categories.append(entry)
     filter_counts = Counter(filter_id for take in takes for filter_id in take["motionFilters"])
     filters = [
         {"id": filter_id, "name": name, "count": filter_counts[filter_id]}

@@ -1,0 +1,86 @@
+{
+  "catalogVersion": "1.1.0",
+  "releaseTag": "v1.1.1",
+  "assets": {
+    "walking-turning": {
+      "filename": "cmu-motion-walking-turning-v1.1.1.zip",
+      "byteCount": 348844204,
+      "sha256": "e9d2b8ea37146938e5db0034b7374f435f764bcaf926e72cb7ad4a27532db6cd"
+    },
+    "running-agility": {
+      "filename": "cmu-motion-running-agility-v1.1.1.zip",
+      "byteCount": 13810721,
+      "sha256": "b2fe23b97ef12592d97522d0b000a2c098f30e0d8cc46bf178485a0f2b2f3191"
+    },
+    "jumping-landing": {
+      "filename": "cmu-motion-jumping-landing-v1.1.1.zip",
+      "byteCount": 34870281,
+      "sha256": "e06896d6f863a5e6f6a59637b279b8e4c916353bf2829ad29621bd7913385aa6"
+    },
+    "balance-recovery": {
+      "filename": "cmu-motion-balance-recovery-v1.1.1.zip",
+      "byteCount": 12166454,
+      "sha256": "3961a40a170ce4ab68ad205dc0278699546596c640ffb57b385e8db90f56c6ec"
+    },
+    "stairs-climbing": {
+      "filename": "cmu-motion-stairs-climbing-v1.1.1.zip",
+      "byteCount": 54945203,
+      "sha256": "bd0f292452476901bbac23af734e3d2b8030000297177198f264d2dbf2b82bd0"
+    },
+    "posture-changes": {
+      "filename": "cmu-motion-posture-changes-v1.1.1.zip",
+      "byteCount": 32668475,
+      "sha256": "c66960cb00b50cedaf67b1aedc2ef2a216eb928270a6e831edb708aa8ac4ed74"
+    },
+    "reaching-handling": {
+      "filename": "cmu-motion-reaching-handling-v1.1.1.zip",
+      "byteCount": 48571751,
+      "sha256": "ddc2cae95e0df4c0907c9b491825f16d5ae5a7056ae2da03893061872369cf54"
+    },
+    "everyday-tasks": {
+      "filename": "cmu-motion-everyday-tasks-v1.1.1.zip",
+      "byteCount": 57918121,
+      "sha256": "6378ec3624f69acc31c482f51be4695e1e54b63130014ebc645682e6f20a7bc7"
+    },
+    "gestures-pantomime": {
+      "filename": "cmu-motion-gestures-pantomime-v1.1.1.zip",
+      "byteCount": 179953135,
+      "sha256": "cd2c8b624451838b76d9fc7a0e964379a6fb6dfae23325f651755e79bf93ead4"
+    },
+    "animal-impressions": {
+      "filename": "cmu-motion-animal-impressions-v1.1.1.zip",
+      "byteCount": 122840482,
+      "sha256": "55db648be9262dfb2b9b339e87909a531d354d0e1fbf3db52708e910726895cc"
+    },
+    "dance": {
+      "filename": "cmu-motion-dance-v1.1.1.zip",
+      "byteCount": 62019296,
+      "sha256": "7cc9f924a8200f661ce09044b77b16ec783dcacf6ec24cd52e505a2e41eb284c"
+    },
+    "sports": {
+      "filename": "cmu-motion-sports-v1.1.1.zip",
+      "byteCount": 65832817,
+      "sha256": "56bb011b21e36380201316cfba6fc37981f810d3e9e61fd66c8df8325e23a0b3"
+    },
+    "acrobatics": {
+      "filename": "cmu-motion-acrobatics-v1.1.1.zip",
+      "byteCount": 17209327,
+      "sha256": "f7281dda608fe71594dfa66d40fdb0ecadcf18c7b950da867ca0abc02b23c044"
+    },
+    "exercise-mobility": {
+      "filename": "cmu-motion-exercise-mobility-v1.1.1.zip",
+      "byteCount": 36973097,
+      "sha256": "646b70977681143f42a773755927fe34e542cdbf2f38a3ceac65d3ac09dbd868"
+    },
+    "action-sequences": {
+      "filename": "cmu-motion-action-sequences-v1.1.1.zip",
+      "byteCount": 52745621,
+      "sha256": "208243e40420dcc493d35d43189057b0370a2327c9807cd2a868b72dcdaa20b8"
+    },
+    "poses-reference": {
+      "filename": "cmu-motion-poses-reference-v1.1.1.zip",
+      "byteCount": 16339121,
+      "sha256": "61161dfac1770d382723d0341237b7aefe483bed882d4f07e8257901970bc2bb"
+    }
+  }
+}

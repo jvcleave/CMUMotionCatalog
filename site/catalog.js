@@ -4,6 +4,7 @@ const byID = (id) => document.getElementById(id);
 const assetRevision = new URL(document.currentScript.src).search;
 const query = byID("query");
 const categorySelect = byID("category");
+const categoryDownload = byID("category-download");
 const motionFilterSelect = byID("motion-filter");
 const tagFilter = byID("tag-filter");
 const tagDialog = byID("tag-dialog");
@@ -280,8 +281,11 @@ function render() {
   page = Math.max(0, Math.min(page, pages - 1));
   const start = page * pageSize;
   byID("results").replaceChildren(...matches.slice(start, start + pageSize).map(cardFor));
-  byID("category-description").hidden = !category;
+  byID("category-summary").hidden = !category;
   byID("category-description").textContent = category?.definition || "";
+  categoryDownload.hidden = !category?.downloadURL;
+  if (category?.downloadURL) categoryDownload.href = category.downloadURL;
+  else categoryDownload.removeAttribute("href");
   byID("status").textContent = count
     ? `Showing ${start + 1}–${Math.min(start + pageSize, count)} of ${count.toLocaleString()} takes`
     : "No takes match your filters.";
